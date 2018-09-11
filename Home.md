@@ -32,7 +32,7 @@
 
 #### 강의 노트 
 
-[강의 노트 전체](https://github.com/dknife/201802_GameMath/blob/master/LectureNotes/GameMathLectureNote_2018_ALL.pdf)
+[강의 노트 전체](https://github.com/dknife/201802_GameMath/raw/master/LectureNotes/GameMathLectureNote_2018_ALL.pdf)
 
 ------------------
 
