@@ -1,1 +1,39 @@
-Welcome to the 201802_GameMath wiki!
+<h2><a href="http://dknife.github.io">강영민 홈페이지로 돌아가기</a></h2>
+
+### 2017-2학기 동명대학교 게임공학과
+
+### 게임수학
+--------------------------------
+
+수업의 목표: 게임과 3차원 콘텐츠 제작에 필요한 수학적 지식을 이해한다.
+
+
+[[성적확인|2016_GM_Scores]]
+
+#### 강의 교재
+
+게임프로그래머를 위한 수학과 OpenGL 프로그래밍 - 강영민 - GS인터비전
+
+
+#### 실습 환경
+
+[Python](https://www.python.org/downloads/) download and install
+
+[PyCharm IDE](https://www.jetbrains.com/pycharm/download/#section=windows) download and install
+
+#### 과제 
+
+과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가? (수요일 분반)
+
+과제 2: 집에 Python을 설치하고, 실습 1의 내용을 실행한 결과를 가져온다.
+
+#### 수시고사
+
+
+#### 강의 노트 
+
+[강의 노트 전체](https://github.com/dknife/GameMath2017/raw/master/LectureNotes/Lec1_Intro.pdf)
+
+------------------
+
+
