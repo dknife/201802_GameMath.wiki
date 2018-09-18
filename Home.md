@@ -31,6 +31,8 @@
 
 수시 1: 그림에 나타난 두 벡터가 이루는 각도를 계산하라.
 
+수시 2: 세 개의 좌표가 주어졌을 때, 이 좌표로 만들어지는 삼각형의 면적을 구하라.
+
 #### 강의 노트 
 
 [강의 노트 전체](https://github.com/dknife/201802_GameMath/raw/master/LectureNotes/GameMathLectureNote_2018_ALL.pdf)
