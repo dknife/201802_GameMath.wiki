@@ -21,6 +21,11 @@
 
 [PyCharm IDE](https://www.jetbrains.com/pycharm/download/#section=windows) download and install
 
+#### 실습
+
+##### 실습 1: Python의 이해
+
+[[Lab00-1 기초|2018GameMathLab0001_basics]]
 
 #### 과제 
 
