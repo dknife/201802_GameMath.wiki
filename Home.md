@@ -29,6 +29,8 @@
 
 [[Lab00-2 main 함수 사용하기|2018GameMathLab0002_basicsMain]]
 
+[[Lab00-3 간단한 벡터 연산 구현|2018GameMathLab0003_VectorBasics]]
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가? (수요일 분반)
