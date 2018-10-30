@@ -33,6 +33,8 @@
 
 [[Lab00-4 Numpy를 이용한 간단한 벡터 연산|2018GameMathLab0004_VectorBasicsWithNumpy]]
 
+[[Lab00-5 벡터 사잇각 계산|2018GameMathLab0005_angleBetweenVectors]]
+
 
 
 #### 과제 
