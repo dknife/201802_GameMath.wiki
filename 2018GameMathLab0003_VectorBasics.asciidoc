@@ -1,5 +1,7 @@
 ``` python
 
+import math
+
 print("Vectors")
 
 v1 = [1, 2, 3]
@@ -37,8 +39,15 @@ def cross(vec1, vec2):
         res.append(vec1[i1]*vec2[i2] - vec1[i2]*vec2[i1])
     return res
 
-   
-print(v1, v2, cross(v1, v2))
+def norm(vec) :
+    sumSquares = 0
+    for i in range(len(vec)):
+        sumSquares = vec[i]*vec[i]
+    return math.sqrt(sumSquares)
+
+def area(p1, p2, p3):
+    return 0.5* norm(cross(subVec(p2, p1), subVec(p3, p1)))
+
 
 ```
 
