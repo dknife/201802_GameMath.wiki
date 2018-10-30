@@ -42,7 +42,7 @@ def cross(vec1, vec2):
 def norm(vec) :
     sumSquares = 0
     for i in range(len(vec)):
-        sumSquares = vec[i]*vec[i]
+        sumSquares += vec[i]*vec[i]
     return math.sqrt(sumSquares)
 
 def area(p1, p2, p3):
