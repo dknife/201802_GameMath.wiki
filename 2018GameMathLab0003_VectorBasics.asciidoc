@@ -1,0 +1,39 @@
+``` python
+
+print("Vectors")
+
+v1 = [1, 2, 3]
+v2 = [1, 1, 1]
+
+def addVec(vec1, vec2) :
+    sum = []
+    for i in range(len(vec1)) :
+        sum.append(vec1[i] + vec2[i])
+    return sum
+
+def subVec(vec1, vec2) :
+    res = []
+    for i in range(len(vec1)) :
+        res.append(vec1[i] - vec2[i])
+    return res
+
+def multSVec(s, vec) :
+    res = []
+    for i in range(len(vec)) :
+        res.append(s * vec[i])
+    return res
+
+def dot(vec1, vec2) :
+    sum = 0
+    for i in range(len(vec1)):
+        sum += vec1[i]*vec2[i]
+    return sum
+
+def cross(vec1, vec2):
+    res = []
+    #?????
+    return res
+
+print(v1, v2, dot(v1, v2))
+```
+
