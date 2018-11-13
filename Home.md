@@ -43,6 +43,8 @@
 
 [[Lab01-3 삼각형과 점의 거리 구하기|2018GameMathLab01_distancePoint_Tri]]
 
+[[Lab01-4 어떤 점에서 삼각형 위로 내린 수선의 발|2018GameMathLab01_distancePoint_Tri_2]]
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가?
