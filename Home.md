@@ -65,6 +65,10 @@
 
 수시 3: 2x2 행렬의 행렬식을 구하라.
 
+수시 4: 중간 고사 다시 풀기
+
+수시 5: python을 이용한 벡터, 행렬 문제 풀이 (벡터:내외적, 행렬:연립방정식 풀기)
+
 #### 강의 노트 
 
 [강의 노트 전체](https://github.com/dknife/201802_GameMath/raw/master/LectureNotes/GameMathLectureNote_2018_ALL.pdf)
