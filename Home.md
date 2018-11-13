@@ -39,6 +39,8 @@
 
 [[Lab01-1 삼각형 내각의 합 구하기|2018GameMathLab01_angles]]
 
+[[Lab01-2 수선의 발 구하기|2018GameMathLab01_projection]]
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가?
