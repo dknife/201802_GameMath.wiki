@@ -35,7 +35,9 @@
 
 [[Lab00-5 벡터 사잇각 계산|2018GameMathLab0005_angleBetweenVectors]]
 
+#### 실습 2: 벡터 다루기 2
 
+[[Lab01-1 삼각형 내각의 합 구하기|2018GameMathLab01_angles]]
 
 #### 과제 
 
