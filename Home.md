@@ -41,7 +41,7 @@
 
 [[Lab01-2 수선의 발 구하기|2018GameMathLab01_projection]]
 
-[[Lab01-3 수선의 발 구하기|2018GameMathLab01_distancePoint_Tri]]
+[[Lab01-3 삼각형과 점의 거리 구하기|2018GameMathLab01_distancePoint_Tri]]
 
 #### 과제 
 
