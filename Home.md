@@ -49,6 +49,8 @@
 
 [[Lab02-1 행렬의 기초|2018GameMathLab02_matrixBasic]]
 
+[[Lab02-2 연립방정식 풀이|2018GameMathLab02_linearSystem]]
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가?
