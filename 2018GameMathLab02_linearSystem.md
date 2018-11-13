@@ -1,5 +1,6 @@
 ``` python
 
+
 import math
 import numpy as np
 
@@ -15,5 +16,14 @@ mat = np.array(
     ]
 )
 
+matInv = np.linalg.inv(mat)
+
 vec = np.array([0,5,7,9,10,8,15])
+solution = matInv.dot(vec)
+
+reproducedVec = mat.dot(solution)
+
+print(solution)
+print(vec)
+print(reproducedVec)
 ```
