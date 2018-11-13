@@ -41,6 +41,8 @@
 
 [[Lab01-2 수선의 발 구하기|2018GameMathLab01_projection]]
 
+[[Lab01-3 수선의 발 구하기|2018GameMathLab01_distancePoint_Tri]]
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가?
