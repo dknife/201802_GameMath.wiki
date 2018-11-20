@@ -1,6 +1,5 @@
 ``` python
 
-
 import numpy as np
 import math
 
@@ -23,8 +22,9 @@ def rotationMatrixY(degree) :
 
 
 p = np.array([3,7,2])
-R = rotationMatrixY(25)
 
-print(R.dot(p))
+for i in range(360):
+    R = rotationMatrixY(float(i))
+    print(R.dot(p), np.linalg.det(R))
 
 ```
