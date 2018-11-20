@@ -80,6 +80,8 @@
 
 수시 5: python을 이용한 벡터, 행렬 문제 풀이 (벡터:내외적, 행렬:연립방정식 풀기)
 
+수시 6: 2차원 공간의 점을 theta만큼 회전시키는 행렬을 유도하라.
+
 #### 강의 노트 
 
 [강의 노트 전체](https://github.com/dknife/201802_GameMath/raw/master/LectureNotes/GameMathLectureNote_2018_ALL.pdf)
