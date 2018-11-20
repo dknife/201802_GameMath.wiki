@@ -51,6 +51,17 @@
 
 [[Lab02-2 연립방정식 풀이|2018GameMathLab02_linearSystem]]
 
+### 실습 4: 수시고사 풀이
+
+[[Lab04-1 수시고사 5 풀이|2018GameMathLab04_test5]]
+
+### 실습 5: 회전
+
+[[Lab05-1 2D 회전|2018GameMathLab05_2DRotation]]
+
+[[Lab05-2 3D 회전|2018GameMathLab05_2DRotation]]
+
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가?
