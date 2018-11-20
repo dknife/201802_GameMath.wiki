@@ -59,7 +59,7 @@
 
 [[Lab05-1 2D 회전|2018GameMathLab05_2DRotation]]
 
-[[Lab05-2 3D 회전|2018GameMathLab05_2DRotation]]
+[[Lab05-2 3D 회전|2018GameMathLab05_3DRotation]]
 
 
 #### 과제 
