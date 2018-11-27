@@ -65,6 +65,8 @@
 
 [[Lab06-1 가시화 기본|2018GameMathLab06_visualization]]
 
+[[Lab06-2 3차원 회전행렬 - 애니메이션|2018GameMathLab06_visualization2]]
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가?
