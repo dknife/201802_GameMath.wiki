@@ -61,6 +61,9 @@
 
 [[Lab05-2 3D 회전|2018GameMathLab05_3DRotation]]
 
+### 실습 6: 행렬과 벡터 가시화
+
+[[Lab06-1 가시화 기본|2018GameMathLab06_visualization]]
 
 #### 과제 
 
