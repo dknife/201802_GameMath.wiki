@@ -21,10 +21,31 @@ class MatrixShow:
         self.time = self.time + 0.1
 
     def OnDraw(self):
-        o = np.array([0,0])
-        v = np.array([1,1,1])
-        self.drawMatrix(self.R)
-        self.drawMatrix(self.I)
+        p1 = np.array([1, 0])
+        p2 = np.array([1, 1])
+        p3 = np.array([0.5, 0.5])
+        p4 = np.array([0.5, 0.25])
+        p5 = np.array([0.75, 0.5])
+        p6 = np.array([0.75, 0.75])
+
+        self.drawPoint(p1)
+        self.drawPoint(p2)
+        self.drawPoint(p3)
+        self.drawPoint(p4)
+        self.drawPoint(p5)
+        self.drawPoint(p6)
+
+        theta = 45.0
+        c = math.cos(math.radians(theta))
+        s = math.sin(math.radians(theta))
+        R = np.array(
+            [
+                [c, -s],
+                [s, c]
+            ])
+
+        self.drawMatrix(R)
+
         return
 
     def drawPoint(self, p, color=[0,0,0]):
@@ -67,8 +88,8 @@ class MatrixShow:
         if len(M[0]) == 2 :
             u = np.array([M[0, 0], M[1, 0]])
             v = np.array([M[0, 1], M[1, 1]])
-            self.drawLine([0, 0, 0], u, [0.5, 0,0])
-            self.drawLine([0, 0, 0], v, [0,0.5,0])
+            self.drawLine([0, 0], u, [0.5, 0, 0])
+            self.drawLine([0, 0], v, [0,0.5, 0])
             self.drawLine(u, u + v, color)
             self.drawLine(v, u + v, color)
         else :
