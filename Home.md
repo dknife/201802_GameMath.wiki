@@ -72,6 +72,8 @@
 
 [[Lab07-1 복소수 기본|2018GameMathLab07_complexNumbers]]
 
+[[Lab07-2 복소수를 이용한 회전|2018GameMathLab07_complexNumbers2]]
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가?
