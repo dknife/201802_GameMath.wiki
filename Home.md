@@ -74,6 +74,8 @@
 
 [[Lab07-2 복소수를 이용한 회전|2018GameMathLab07_complexNumbers2]]
 
+[[Lab07-3 쿼터니언의 곱|2018GameMathLab07_quaternion1]]
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가?
