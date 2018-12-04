@@ -70,7 +70,7 @@
 
 ### 실습 7: 복소수와 변환
 
-[[Lab06-1 복소수 기본|2018GameMathLab07_complexNumbers]]
+[[Lab07-1 복소수 기본|2018GameMathLab07_complexNumbers]]
 
 #### 과제 
 
