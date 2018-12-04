@@ -67,6 +67,11 @@
 
 [[Lab06-2 3차원 회전행렬 - 애니메이션|2018GameMathLab06_visualization2]]
 
+
+### 실습 7: 복소수와 변환
+
+[[Lab06-1 복소수 기본|2018GameMathLab07_complexNumbers]]
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가?
