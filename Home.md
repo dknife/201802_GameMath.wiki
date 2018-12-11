@@ -82,6 +82,8 @@
 
 [[Lab08-2 쿼터니언을 이용한 회전 애니메이션 준비|2018GameMathLab08_quaternionR2]]
 
+>> [[Lab08-3 쿼터니언을 이용한 회전 애니메이션 완성|2018GameMathLab08_quaternionR2done]]
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가?
