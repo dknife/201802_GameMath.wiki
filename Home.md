@@ -76,6 +76,10 @@
 
 [[Lab07-3 쿼터니언의 곱|2018GameMathLab07_quaternion1]]
 
+### 실습 8: 쿼터니언 회전
+
+[[Lab08-1 쿼터니언과 회전|2018GameMathLab08_quaternionR1]]
+
 #### 과제 
 
 과제 1: 벡터란 무엇이고 벡터는 어디에 이용되는가?
