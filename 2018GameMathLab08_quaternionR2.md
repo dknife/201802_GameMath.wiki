@@ -25,11 +25,15 @@ def QuaternionMult(q1, q2):
 class ComplexNumber:
     def __init__(self):
         self.time = 0
-        self.Transform = 1 + 1j
+        self.q = [0, 0, 0, 0]
+        self.qC= [0, 0, 0, 0] 
 
 
     def OnIdle(self):
         self.time = self.time + 0.01
+        
+        # self.q, self.qC 재설정
+        
 
 
 
@@ -44,6 +48,8 @@ class ComplexNumber:
         self.drawPoint(p2)
         self.drawPoint(p3)
         self.drawPoint(p4)
+        
+        # P1 = self.q * p1 * self.qC
 
 
     def drawPoint(self, p, color=[1,0,0]):
@@ -71,6 +77,7 @@ class ComplexNumber:
     def drawComplexNumbers(self, zList, color):
         for i in range(len(zList)):
             self.drawComplex(zList[i], color)
+
 
 ```
 
